@@ -1,4 +1,4 @@
-# Estudios de vivienda: Argentina (2622 estudios abiertos de Aptología)
+# Estudios de vivienda: Argentina (2623 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-argentina-d4fee/
 
@@ -850,6 +850,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Confluencia (Argentina) vs Torres Vedras (Portugal): Torres Vedras (Portugal) es 3,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-d4fee/comparar-venta-confluencia-ar-vs-torres-vedras-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-torres-vedras-pt> |
 | [Venta en Confluencia (Argentina) vs Vannes (Francia): Vannes (Francia) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-d4fee/comparar-venta-confluencia-ar-vs-vannes-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-vannes-fr> |
 | [Venta en Confluencia (Argentina) vs Vernon (Canadá): Vernon (Canadá) es 2,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-d4fee/comparar-venta-confluencia-ar-vs-vernon-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-vernon-ca> |
+| [Venta en Confluencia (Argentina) vs Vigo (España): Vigo (España) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-d4fee/comparar-venta-confluencia-ar-vs-vigo-es.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-vigo-es> |
 | [Venta en Confluencia (Argentina) vs Villa Allende (Argentina): Villa Allende (Argentina) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-d4fee/comparar-venta-confluencia-vs-villa-allende.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-vs-villa-allende> |
 | [Venta en Confluencia (Argentina) vs Villeurbanne (Francia): Villeurbanne (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-d4fee/comparar-venta-confluencia-ar-vs-villeurbanne-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-villeurbanne-fr> |
 | [Venta en Confluencia (Argentina) vs Viña del Mar (Chile): Viña del Mar (Chile) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-d4fee/comparar-venta-confluencia-ar-vs-vina-del-mar-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-vina-del-mar-cl> |
